@@ -11,6 +11,6 @@
 - Easy to assemble
 - Custom Kernel and OS
 - Runs interpreted LUA for Apps
-- Easy to create your own apps in a Inside IDE and share them within a local network
+- Easy to create your own apps in a internal IDE and share them within a local network
 
-Here you will learn how to use the Razor Kernel LUA APIs and functions to create your own apps for it.
+
