@@ -12,5 +12,6 @@
 - Custom Kernel and OS
 - Runs interpreted LUA for Apps
 - Easy to create your own apps in a internal IDE and share them within a local network
+- Capable of 3D Rendering using an internal algorithm, running entirely on CPU
 
 
