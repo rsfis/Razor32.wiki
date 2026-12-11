@@ -2,12 +2,12 @@
 ### Fiscion Razor32 is a complete mini oldstyle computer.
 
 ## Detailed Specs.:
-- Powered by ESP32 S3 Chip with 8mb RAM and 16mb Flash
-- Embedded TFT Screen
-- 30 keys Matricial Keyboard. Each key has X and Y push up output
+- Powered by ESP32 S3 240mHz Chip with 8mb RAM and 16mb Flash
+- Embedded TFT Screen 80mHz
+- 30 keys Matricial Keyboard
 - 3000mah Rechargeable Battery
 - Case Easy and Light to Carry
-- USB C charging port
+- MicroUSB charging port
 - Easy to assemble
 - Custom Kernel and OS
 - Runs interpreted LUA for Apps
