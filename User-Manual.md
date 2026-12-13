@@ -26,3 +26,4 @@ Disconnect from AI. Reconnect with own computing thinking.
 
 # 1. Introduction
 ## 1.1 What is Razor32?
+Razor32 is a complete mini oldstyle computer, coming with Boot sequence, Kernel, Home page and custom apps.
